@@ -79,7 +79,7 @@ const FloatingInput = React.forwardRef<HTMLInputElement, FloatingInputProps>(
     const isSmall = size === "sm"
 
     const baseInputClasses =
-      "w-full min-w-0 rounded-lg border-0 bg-muted ring-1 ring-[#d4d4d8] hover:ring-black/45 text-foreground placeholder:text-muted-foreground outline-none focus-visible:ring-2 focus-visible:ring-black/35 transition-colors disabled:pointer-events-none disabled:opacity-50 tabular-nums"
+      "w-full min-w-0 rounded-sm border-0 bg-muted ring-1 ring-[#d4d4d8] hover:ring-black/45 text-foreground placeholder:text-muted-foreground outline-none focus-visible:ring-2 focus-visible:ring-black/35 transition-colors disabled:pointer-events-none disabled:opacity-50 tabular-nums"
 
     return (
       <div className="relative w-full">

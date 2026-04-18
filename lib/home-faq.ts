@@ -35,9 +35,9 @@ export const homeFaqItems: HomeFaqItem[] = [
   },
   {
     id: "only-agents",
-    q: "Do you only work with real estate agents and strata companies?",
+    q: "Who do you work with?",
     paragraphs: [
-      "No — while we specialise in supporting real estate agents and strata companies, we also work directly with landlords and homeowners. Whether it’s a one‑off repair or ongoing property care, our team is here to help.",
+      "We support property managers, real estate agents, landlords, homeowners, and commercial clients. Our services are coordinated under one roof — so the same team can help whether it is a rental repair, a home fix, or site maintenance.",
     ],
   },
 ]

@@ -24,7 +24,7 @@ export function HomePageSeoSchema() {
     url: SITE,
     logo: `${SITE}/devoted-logo.png`,
     description:
-      "All-in-one maintenance and repairs for real estate agents across Sydney. One call, one invoice, job done.",
+      "All-in-one maintenance and repairs across Sydney — handyman, electrical, plumbing, gardens, painting, cleaning, and more under one roof.",
     email: "support@devotedservices.com.au",
     telephone: "+61430421184",
     areaServed: {

@@ -55,10 +55,11 @@
   --card-foreground: oklch(0.141 0.005 285.823);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.141 0.005 285.823);
-  --primary: #0a77fc;
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: #0c1929;
-  --secondary-foreground: oklch(0.985 0 0);
+  /* Warm gold CTAs; dark forest green for secondary surfaces (header, hero, footer). */
+  --primary: #e4bc2f;
+  --primary-foreground: #082323;
+  --secondary: #082323;
+  --secondary-foreground: oklch(0.97 0.01 145);
   --muted: oklch(0.94 0.002 286.3);
   --muted-foreground: oklch(0.552 0.016 285.938);
   --accent: oklch(0.967 0.001 286.375);
@@ -72,7 +73,9 @@
   --chart-3: oklch(0.596 0.145 163.225);
   --chart-4: oklch(0.508 0.118 165.612);
   --chart-5: oklch(0.432 0.095 166.913);
-  --radius: 0.875rem;
+  --radius: 0;
+  /* Matches main content `padding-top` so the fixed header does not leave a gap. */
+  --site-header-height: 6rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.141 0.005 285.823);
   --sidebar-primary: oklch(0.577 0.245 27.325);
@@ -90,10 +93,11 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.21 0.006 285.885);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: #0a77fc;
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: #0c1929;
-  --secondary-foreground: oklch(0.985 0 0);
+  /* Warm gold CTAs; dark forest green for secondary surfaces (header, hero, footer). */
+  --primary: #e4bc2f;
+  --primary-foreground: #082323;
+  --secondary: #082323;
+  --secondary-foreground: oklch(0.97 0.01 145);
   --muted: oklch(0.25 0.006 286.033);
   --muted-foreground: oklch(0.705 0.015 286.067);
   --accent: oklch(0.274 0.006 286.033);
@@ -157,14 +161,14 @@ html {
     @apply leading-relaxed;
   }
 
-  /** Left-to-right image hero: slightly stronger overlay below `md` than desktop (subtle bump, not full scrim). */
+  /** Left-to-right image hero: dark green scrim so the hero matches header/footer secondary. */
   .hero-gradient-r {
-    @apply absolute inset-y-0 left-0 w-full bg-gradient-to-r from-black/95 via-black/74 to-black/54 md:from-black/95 md:via-black/60 md:to-black/30;
+    @apply absolute inset-y-0 left-0 w-full bg-gradient-to-r from-secondary/95 via-secondary/78 to-secondary/42 md:from-secondary/95 md:via-secondary/62 md:to-secondary/28;
   }
 
-  /** Full-bleed vertical hero (e.g. 404): modest lift on small screens only. */
+  /** Full-bleed vertical hero (e.g. 404): same green family as horizontal hero. */
   .hero-gradient-b {
-    @apply absolute inset-0 bg-gradient-to-b from-black/88 via-black/78 to-black/88 md:from-black/80 md:via-black/70 md:to-black/85;
+    @apply absolute inset-0 bg-gradient-to-b from-secondary/92 via-secondary/80 to-secondary/90 md:from-secondary/88 md:via-secondary/72 md:to-secondary/88;
   }
 }
 

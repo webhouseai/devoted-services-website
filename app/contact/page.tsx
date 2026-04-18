@@ -43,7 +43,7 @@ export default function ContactPage() {
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <div className="rounded-lg border border-white/20 bg-white/10 px-4 py-4 shadow-sm backdrop-blur-sm sm:min-w-[min(100%,17rem)] sm:flex-1">
+              <div className="rounded-md border border-white/20 bg-white/10 px-4 py-4 shadow-sm backdrop-blur-sm sm:min-w-[min(100%,17rem)] sm:flex-1">
                 <p className="text-[11px] font-semibold tracking-[0.12em] text-white/80 uppercase">Phone</p>
                 <a
                   href="tel:+61430421184"
@@ -53,7 +53,7 @@ export default function ContactPage() {
                 </a>
                 <p className="mt-2 text-sm leading-snug text-white/75">Speak with our team about your maintenance needs.</p>
               </div>
-              <div className="rounded-lg border border-white/20 bg-white/10 px-4 py-4 shadow-sm backdrop-blur-sm sm:min-w-[min(100%,17rem)] sm:flex-1">
+              <div className="rounded-md border border-white/20 bg-white/10 px-4 py-4 shadow-sm backdrop-blur-sm sm:min-w-[min(100%,17rem)] sm:flex-1">
                 <p className="text-[11px] font-semibold tracking-[0.12em] text-white/80 uppercase">Email</p>
                 <a
                   href="mailto:support@devotedservices.com.au"
@@ -66,7 +66,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-border bg-white p-5 text-foreground shadow-xl md:p-6">
+          <div className="rounded-md border border-border bg-white p-5 text-foreground shadow-xl md:p-6">
             <p className="mb-3 text-2xl font-bold text-foreground md:text-3xl">Enquire now</p>
             <EnquiryForm fieldPrefix="contact-hero" textareaClassName="min-h-28" />
           </div>

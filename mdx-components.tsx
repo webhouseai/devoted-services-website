@@ -75,7 +75,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     },
     /** GFM tables: wrapper scrolls on small screens; inner table keeps `display: table` (never `block`). */
     table: ({ children, className, ...props }) => (
-      <div className="not-prose my-8 overflow-x-auto rounded-xl border border-border bg-background shadow-sm">
+      <div className="not-prose my-8 overflow-x-auto rounded-md border border-border bg-background shadow-sm">
         <table
           className={cn(
             "w-full min-w-[min(100%,36rem)] border-collapse text-left text-sm md:text-base",

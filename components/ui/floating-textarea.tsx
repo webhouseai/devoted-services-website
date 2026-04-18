@@ -83,7 +83,7 @@ const FloatingTextarea = React.forwardRef<HTMLTextAreaElement, FloatingTextareaP
           onBlur={handleBlur}
           onChange={handleChange}
           className={cn(
-            "w-full min-w-0 resize-none rounded-lg border-0 bg-muted px-3 pt-6 pb-2 text-base text-foreground ring-1 ring-[#d4d4d8] hover:ring-black/45 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-black/35 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
+            "w-full min-w-0 resize-none rounded-sm border-0 bg-muted px-3 pt-6 pb-2 text-base text-foreground ring-1 ring-[#d4d4d8] hover:ring-black/45 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-black/35 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
             !placeholder && !isFocused && "placeholder:opacity-0",
             !placeholder && isFocused && "placeholder:opacity-100",
             placeholder && "placeholder:opacity-100",

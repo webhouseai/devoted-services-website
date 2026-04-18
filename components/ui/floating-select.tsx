@@ -76,7 +76,7 @@ const FloatingSelect = React.forwardRef<HTMLSelectElement, FloatingSelectProps>(
           onFocus={handleFocus}
           onBlur={handleBlur}
           className={cn(
-            "w-full min-w-0 cursor-pointer appearance-none rounded-lg border-0 bg-muted text-foreground ring-1 ring-[#d4d4d8] hover:ring-black/45 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-black/35 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
+            "w-full min-w-0 cursor-pointer appearance-none rounded-sm border-0 bg-muted text-foreground ring-1 ring-[#d4d4d8] hover:ring-black/45 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-black/35 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
             isSmall
               ? "h-10 px-2.5 pt-3.5 pb-0 pr-8 text-sm"
               : "h-13 min-h-[52px] px-3 pt-6 pb-2 pr-10 text-base",

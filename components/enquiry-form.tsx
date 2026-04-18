@@ -25,7 +25,7 @@ type EnquiryFormProps = {
 export function EnquiryForm({
   fieldPrefix = "enquiry",
   textareaClassName = "min-h-28",
-  buttonClassName = "h-12 w-full text-base font-semibold md:h-13 lg:text-lg",
+  buttonClassName = "w-full",
   redirectPath = "/thank-you",
 }: EnquiryFormProps) {
   const router = useRouter()
@@ -128,10 +128,7 @@ export function EnquiryForm({
       <button
         type="submit"
         disabled={isSubmitting}
-        className={cn(
-          buttonVariants({ variant: "default", size: "lg" }),
-          buttonClassName
-        )}
+        className={cn(buttonVariants({ variant: "default" }), buttonClassName)}
       >
         {isSubmitting ? "Sending…" : "Send Message"}
       </button>
