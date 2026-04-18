@@ -9,7 +9,7 @@ frontend:
         - pnpm install --frozen-lockfile
     build:
       commands:
-        - env | grep -e ^RESEND_API_KEY= >> .env.production
+        - env | grep -e ^RESEND_API_KEY= >> .env.production || true
         - env | grep -e ^RESEND_FROM_EMAIL= >> .env.production || true
         - env | grep -e ^ENQUIRY_TO_EMAIL= >> .env.production || true
         - pnpm run build
